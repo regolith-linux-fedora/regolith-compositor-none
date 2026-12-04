@@ -12,6 +12,7 @@ BuildArch:      noarch
 BuildRequires:  make
 
 Provides:       regolith-compositor
+Conflicts:      regolith-compositor
 
 %description
 This package provides the regolith compositor init
